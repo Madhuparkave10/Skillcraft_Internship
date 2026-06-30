@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sudoku Solver</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div>
+        <p class="eyebrow">Task 3.1</p>
+        <h1>Sudoku Solver</h1>
+        <p class="subtitle">
+          Enter a puzzle in the grid below, then solve it with the backtracking algorithm.
+        </p>
+      </div>
+    </header>
+
+    <section class="panel">
+      <div id="grid" class="grid" aria-label="Sudoku grid"></div>
+
+      <div class="controls">
+        <button id="solveBtn" type="button" class="btn btn-primary">Solve Puzzle</button>
+        <button id="sampleBtn" type="button" class="btn">Load Sample</button>
+        <button id="clearBtn" type="button" class="btn">Clear Grid</button>
+        <button id="resetBtn" type="button" class="btn">Reset</button>
+      </div>
+
+      <p id="status" class="status" role="status">Enter numbers 1-9 or leave cells empty.</p>
+    </section>
+
+    <section class="info">
+      <article>
+        <h2>How to use</h2>
+        <ul>
+          <li>Click a cell and type a digit from 1 to 9.</li>
+          <li>Use Backspace or Delete to clear a cell.</li>
+          <li>Arrow keys move between cells.</li>
+        </ul>
+      </article>
+      <article>
+        <h2>Run the app</h2>
+        <ol>
+          <li>Compile all Java files in Task3.1.</li>
+          <li>Run <code>java SudokuWebServer</code>.</li>
+          <li>Open <code>http://localhost:8080</code>.</li>
+        </ol>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
